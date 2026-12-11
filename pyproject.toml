@@ -1,0 +1,10 @@
+[project]
+name = "sample-s3-vectors-migration"
+version = "0.1.0"
+description = "Move embeddings from Pinecone or pgvector into Amazon S3 Vectors, switch retrievers, and re-embed nightly behind a pointer."
+requires-python = ">=3.11,<3.14"
+license = { text = "MIT-0" }
+
+[tool.pytest.ini_options]
+pythonpath = ["scripts"]
+testpaths = ["tests"]

@@ -1,0 +1,18 @@
+# Versions installed and tested together on 2026-12-11 (Python 3.11, 3.12 and 3.13). Supported: Python 3.11 to 3.13.
+# llama-index-vector-stores-s3==0.5.0 needs Python below 3.14, so pip fails on 3.14 and later.
+# numpy stays on 2.4.6: numpy 2.5.x requires Python 3.12+.
+boto3==1.44.20
+botocore==1.44.20
+numpy==2.4.6
+# export_pinecone.py
+pinecone==10.3.0
+# export_pgvector.py
+psycopg[binary]==3.3.10
+pgvector==0.5.1
+# retriever_langchain.py
+langchain-aws==1.10.2
+langchain-core==1.9.2
+# retriever_llamaindex.py
+llama-index-core==0.14.26
+llama-index-vector-stores-s3==0.5.0
+llama-index-embeddings-bedrock==0.10.0
